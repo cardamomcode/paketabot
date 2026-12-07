@@ -31,7 +31,7 @@ NUGET
     Scriptorium.Ink (0.5)
       Fable.Core (>= 5.2)
       FSharp.Core (>= 10.0.101)
-    Scriptorium.Nib (0.4.1)
+    Scriptorium.Nib (0.5)
       FSharp.Core (>= 10.0.101)
       Scriptorium.Ink (>= 0.5)
     Scriptorium.Parchment (0.6.1)
